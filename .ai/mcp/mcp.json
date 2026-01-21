@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "laravel-boost": {
+      "command": "/home/mystic/.config/herd-lite/bin/php",
+      "args": [
+        "/home/mystic/PhpstormProjects/chirper/artisan",
+        "boost:mcp"
+      ]
+    }
+  }
+}
